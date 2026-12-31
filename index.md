@@ -4,7 +4,7 @@ title: Volkswagen OBD2 Diagnostics - Privacy Policy
 
 # Volkswagen OBD2 Diagnostics - Privacy Policy
 
-Last updated: December 29, 2026
+Last updated: December 31, 2026
 
 Volkswagen OBD2 Diagnostics needs no account and does not send your name, location or chassis number (VIN) to the developer.
 
@@ -17,6 +17,8 @@ Volkswagen OBD2 Diagnostics needs no account and does not send your name, locati
 **Purchases.** Purchases are processed by Google Play Billing. Payment information is handled by Google and is not received or stored by the developer.
 
 **Voice alerts.** Spoken alerts use the text-to-speech engine installed on the device. No audio is recorded.
+
+**Voice input.** Voice commands and dictated feedback open the speech recognition of your device (on most devices Google's). That service records and recognises your voice under its own privacy policy. The app has no microphone permission, receives only the recognised text and uses a voice command only on your device.
 
 **Feedback and exports.** Reports, logs, or feedback messages that you export yourself are shared only when the user explicitly chooses an export, share, or send-feedback action, and only with the recipient the user selects. Data stored locally by the app can be removed by clearing app data or uninstalling the app.
 
@@ -45,6 +47,8 @@ Contact: serkantosun3534@gmail.com
 Volkswagen OBD2 Diagnostics hesap istemez; adınızı, konumunuzu veya şasi numaranızı geliştiriciye göndermez. Araç ve arıza verileri kullanıcının cihazında yerel olarak işlenir. İstisnalar, aşağıda anlatılan ve izninize bağlı iki özelliktir: yapay zekâ açıklaması ve destek için veri gönderimi. Bluetooth, yakın cihazlar, konum, Wi-Fi ve internet izinleri yalnızca uyumlu OBD2 adaptörüyle bağlantı kurmak ve Google Play hizmetlerini kullanmak içindir; konum izlenmez veya saklanmaz. Ücretsiz sürümde Google AdMob reklamları gösterilir; AdMob reklam kimliği gibi cihaz tanımlayıcılarını Google'ın gizlilik politikasına göre kullanabilir. Satın alımlar Google Play üzerinden yapılır. Dışa aktardığınız raporlar ve geri bildirimler yalnızca kullanıcı açıkça paylaşmayı seçtiğinde gönderilir.
 
 **Yapay zekâ arıza kodu açıklaması (isteğe bağlı).** Kullanıcı bir arıza kodunu açıp yapay zekâ açıklaması istediğinde ve uygulamadaki onay penceresinde izin verdiyse, uygulama arıza kodunu, kısa açıklamasını, araç markasını, uygulama dilini ve rastgele bir kurulum kimliğini sunucumuza (ai.turcoder26.com, Cloudflare) gönderir. Sunucu kod, açıklama, marka ve dili Anthropic, PBC'ye iletir; açıklamayı Anthropic'in Claude modeli yazar. Kurulum kimliği Anthropic'e gönderilmez; cihazdan veya kullanıcıdan türetilmeyen rastgele bir değerdir ve yalnızca günlük kullanım sınırı için kullanılır, 48 saat sonra silinir. Açıklamalar kimlik olmadan koda göre en fazla 30 gün önbellekte tutulur. Kullanıcı bir açıklamayı hatalı diye bildirirse bildirim ve açıklama en fazla 180 gün saklanır. Ad, e-posta, konum, şasi numarası veya canlı araç verisi gönderilmez. Kullanıcı onayı uygulamada istediği zaman geri alabilir; sonrasında hiçbir şey gönderilmez.
+
+**Sesli giriş.** Sesli komutlar ve sesle yazdırılan geri bildirim, cihazının kendi konuşma tanıma hizmetini açar (çoğu cihazda Google'ınki). Sesini bu hizmet kendi gizlilik politikasına göre kaydeder ve yazıya çevirir. Uygulamanın mikrofon izni yoktur, yalnızca tanınan yazıyı alır ve sesli komutu yalnızca cihazında kullanır.
 
 **Destek için veri gönderimi (isteğe bağlı)**
 
